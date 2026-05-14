@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pandas
+numpy
+scikit-learn
+google-generativeai
+pydantic-settings
+python-dotenv
